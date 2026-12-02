@@ -44,3 +44,7 @@ godot --headless --path . --export-release Web web/index.html
 Noto Sans TC 字型來自 Google Fonts，依 SIL Open Font License 發布，見 `assets/FONT-LICENSE.txt`。Godot 引擎為 MIT 授權，相關聲明隨網頁匯出附帶於本專案 THIRD-PARTY.md。使用者提供的原始參考圖片不放入公開 3D 遊戲資產。
 
 尚待學生試玩、教師內容審查與不同手機裝置效能測試。學習成效不因 AI 設計或程式通關測試而視為已驗證。
+
+線上遊玩：https://profchwu.github.io/plant-island/
+
+2026-12-02：28 項 Godot 整合檢查通過；已在瀏覽器確認 WebGL 場景載入與植物互動。GitHub Pages 初次部署成功。

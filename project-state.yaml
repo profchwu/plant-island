@@ -2,9 +2,9 @@ project_id: plant-island-3d
 mode: continuous
 current_phase: sdlc-release
 requirements_version: '3.0'
-gate_status: in_progress
+gate_status: awaiting_user_acceptance
 dt_handoff: approved
-sdlc_release: pending
+sdlc_release: approved
 final_acceptance: pending
 confirmed:
   - 國小高年級，植物構造與功能，10–15 分鐘
@@ -28,3 +28,4 @@ known_limitations:
   - 尚未進行學生試玩與教師審查
   - 未建立完整釣魚或作物生長系統
   - 小螢幕建議橫向遊玩，未完成不同手機效能驗證
+
