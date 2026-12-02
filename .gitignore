@@ -1,0 +1,7 @@
+.godot/
+web/
+templates/
+*.log
+*.blend1
+*.tmp
+.DS_Store
